@@ -1,3 +1,5 @@
+
+
 #!/bin/bash
 
 echo "Pulling latest code..."
@@ -31,3 +33,13 @@ run_command("npm install", "Installing dependencies")
 run_command("pm2 restart app", "Restarting app")
 
 print("✅ Deployment complete!")
+
+
+
+#!/bin/bash
+
+echo "Disk Usage:"
+df -h
+
+echo "Memory Usage:"
+free -h
